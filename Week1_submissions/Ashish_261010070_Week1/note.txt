@@ -1,0 +1,2 @@
+The saved output video file was corrupted and would not open because the rescale factor used for cv.VideoWriter (0.4) did not match the rescale factor used inside the loop (0.45).
+Fix: Used a single SCALE = 0.45 variable for both VideoWriter and the loop.
