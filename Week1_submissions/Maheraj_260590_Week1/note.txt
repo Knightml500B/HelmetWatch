@@ -1,0 +1,3 @@
+I had problem with correctness of the timer, so I looked at the docs of OpenCV.
+I saw getTickFrequency() and getTickCount() functions. So I used them with a time tracer.
+Instead of my older approach of setting fixed fps and counting time via that
